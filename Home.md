@@ -1,3 +1,3 @@
 Welcome to the dotmailer-magento-extension wiki!
 
-[AOE composer install](aoe_composer)
+[Using AOE composer to install](aoe_composer)
